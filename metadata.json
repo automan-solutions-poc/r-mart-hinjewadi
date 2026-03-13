@@ -1,0 +1,7 @@
+{
+  "name": "R Mart Stores - Hinjawadi Supermarket",
+  "description": "Professional website for R Mart Stores, your neighborhood supermarket in Hinjawadi offering quality groceries at discounted prices.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
